@@ -1,0 +1,16 @@
+{
+  "name": "Seakun Frontend Assessment",
+  "short_name": "Seakun",
+  "description": "Frontend Assessment using Vue.js by Satria Arya Diva",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/brand_seakun_white.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
